@@ -4,7 +4,7 @@ Privacy Policy
 
 Last Updated: July 5, 2026
 
-This Privacy Policy governs your use of the software application Goodbye Insomnia: Sleep Aid (the "Application") for mobile devices, which was created by [Insert Your Name or Studio Name] (the "Developer").
+This Privacy Policy governs your use of the software application Goodbye Insomnia: Sleep Aid (the "Application") for mobile devices, which was created by "KhayrApps" (the "Developer").
 
 The Application is a sleep aid utility designed to play audio sounds and provide relaxation tools. This Policy explains how information is collected, protected, and used within the Application.
 
@@ -47,4 +47,4 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 
 If you have any questions or concerns regarding this Privacy Policy or the Application, please contact us at:
 
-Email: [Insert Your Contact Email]
+Email: khayrapps.ps@gmail.com
