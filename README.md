@@ -1,4 +1,4 @@
-# khayrappsps-wq.github.io
+# goodbye-insomnia.github.io
 
 Privacy Policy
 
